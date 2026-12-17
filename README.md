@@ -16,13 +16,11 @@ Das kleine Einmaleins als Jump’n’Run. Fünf Welten zum Anspielen, ohne Anmel
 Gerechnet wird an jeder Brücke: Jedes Brett ist eine Aufgabe, und nur die richtige Antwort legt es. Der Lernstand der Demo ist erfunden
 („kann fast alles“), darum kommen vor allem die schweren Aufgaben zwischen 6 und 9. Alle Welten sind von Anfang an offen.
 
-**Trailer, neue Fassung (Winter 2026, 100 s):** https://kenaj85.github.io/kuller-demo/kuller-trailer-5.mp4
+**Trailer (Winter 2026, 105 s):** https://kenaj85.github.io/kuller-demo/kuller-trailer.mp4
 
-**Trailer vom Herbst (105 s):** https://kenaj85.github.io/kuller-demo/kuller-trailer.mp4
-
-Beide Trailer sind aus dem echten Spiel gerendert: Eine Regie führt Kuller durch die Welten, die Musik kommt aus der Klang-Engine des Spiels
-(jede Note gerechnet, keine Aufnahme). Ab der Mitte träumt Kuller, was nachts passiert. In der neuen Fassung: Antworten werden gewogen, ein
-Stellwerk gibt das Signal, ein Bauplan entsteht, Bautrupps bauen im Staffellauf, ein kleiner Rechner spielt die neue Welt hundertfach durch,
-und am Morgen steht sie da: das Dinotal.
+Der Trailer ist aus dem echten Spiel gerendert: Eine Regie führt Kuller durch die Welten, die Musik kommt aus der Klang-Engine des Spiels
+(jede Note gerechnet, keine Aufnahme). Ab der Mitte träumt Kuller, was nachts passiert: Antworten landen im Event Log, ein Planner schreibt
+die Spec, ein Generator baut mit Subagenten, ein Evaluator spielt die neue Welt mit Bots durch und verfälscht zur Probe den Rechenkern, und
+nur was grün ist, geht live. Am Morgen steht eine neue Welt da. Uhrzeiten und Zähler im Film sind Beispiele in der richtigen Größenordnung.
 
 Dieses Repository enthält nur die gebaute Seite und den Trailer, keine Quelle.
