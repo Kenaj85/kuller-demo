@@ -1,17 +1,22 @@
 # Kuller · Demo
 
-Das kleine Einmaleins als Jump’n’Run. Fünf Welten zum Anspielen, ohne Anmeldung, speichert nichts, sendet nichts.
+Das kleine Einmaleins als Jump’n’Run. Sieben Welten zum Anspielen, ohne Anmeldung, speichert nichts, sendet nichts.
 
 **Spielen:** https://kenaj85.github.io/kuller-demo/
 
-## Was in der Demo steckt (Fassung 3)
+## Was in der Demo steckt (Fassung 4)
 
-- **Leuchtturmküste:** Flaschenpost einsammeln und zum Briefkasten tragen, an Möwe und Maulwurf vorbei.
-- **Wolkenstufen:** senkrecht nach oben, der Wind trägt.
+- **Leuchtturmküste:** Flaschenpost zum Briefkasten tragen, während die Flut steigt und eine Krake zusieht.
+- **Eisfall:** ein Schiff im Eis und Eicheln, die man auf ihren Schalter rollt.
 - **Glutkessel:** dunkel und glühend, mit Kisten und Schaltern, die man lesen muss.
 - **Honigwabe:** Honig, Trampoline und eine Bienenkönigin.
+- **Riesen-Baumhaus:** Dominosteine umstoßen; sie fallen zum Steg oder zur Treppe.
+- **Kirmes bei Nacht:** Kettenkarussell, Riesenrad, ein dunkles Zelt.
 - **Dinotal** (Traumwelt): ein Langhals als Brücke und ein Ei, das zurück ins Nest will.
-- **Baumhaus:** halb eingerichtet. Nach 25 richtigen Antworten ist ein Wunsch frei, und was man wählt, steht danach darin.
+- **Baumhaus:** halb eingerichtet, zum Hineinschauen in 3D. Nach 30 richtigen Antworten ist ein Wunsch frei, und was man wählt, steht danach darin.
+
+Neu gegenüber Fassung 3: die Grafik (Kuller selbst, die Karte als Strickleiter, das Baumhaus), jede Welt in der Fassung, die heute gespielt
+wird, und drei Mechaniken, die es vorher nicht gab: Flut, Dominosteine, Kettenkarussell.
 
 Gerechnet wird an jeder Brücke: Jedes Brett ist eine Aufgabe, und nur die richtige Antwort legt es. Der Lernstand der Demo ist erfunden
 („kann fast alles“), darum kommen vor allem die schweren Aufgaben zwischen 6 und 9. Alle Welten sind von Anfang an offen.
