@@ -21,3 +21,4 @@ Das Zahnrad oben rechts führt hinter zwei Rechenfragen in den Elternbereich: Le
 - **Gespeichert wird nur auf diesem Gerät,** im Speicher des Browsers. Kuller sendet nichts und fragt nirgends an; es gibt kein Konto.
 - Wer die Browserdaten löscht, löscht den Spielstand. Im Elternbereich lässt er sich als Datei sichern und wieder einspielen, auch auf einem anderen Gerät.
 - Der Name, den das Kind am Anfang eintippt, bleibt ebenfalls auf dem Gerät.
+- **Ruckelt das Bild,** zeichnet Kuller von selbst gröber. Unter Einstellungen lässt sich die Bildschärfe auch fest wählen (Fein, Mittel, Grob); dort steht, mit wie vielen Bildern je Sekunde zuletzt gespielt wurde.
