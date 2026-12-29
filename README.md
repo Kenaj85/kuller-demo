@@ -1,22 +1,42 @@
-# Kuller
+# Kuller · Wo es leuchtet
 
-Das kleine Einmaleins als Jump’n’Run. Kuller rollt durch sieben Welten, und an jeder Brücke wird gerechnet: Jedes Brett ist eine Aufgabe, nur die richtige Antwort legt es.
+Das kleine Einmaleins als Jump’n’Run. Kuller wohnt allein im Baum. Nachts ist es bei ihm dunkel, aber in der Ferne leuchtet es, und er will wissen, wer dort das Licht anmacht. Der Weg hat Lücken: An jeder Brücke wird gerechnet. Jedes Brett ist eine Malaufgabe, und nur die richtige Antwort legt es.
 
 **Spielen:** https://kenaj85.github.io/kuller-demo/
 
-Am Telefon quer halten. Wer mag, legt die Seite auf den Home-Bildschirm.
+Am Telefon quer halten. Am schönsten läuft Kuller vom Home-Bildschirm: in Safari auf „Teilen“ tippen, dann auf „Zum Home-Bildschirm“; in Chrome über das Menü „Zum Startbildschirm hinzufügen“. Dann startet das Spiel wie eine App und füllt das ganze Bild.
 
-## Was drin ist
+## Die Geschichte
 
-- **Sieben Welten:** Leuchtturmküste, Eisfall, Glutkessel, Honigwabe, Riesen-Baumhaus, Kirmes bei Nacht und das Dinotal als Traumwelt.
-- **Ein Baumhaus,** das mit den Wünschen wächst: Nach 50 richtigen Antworten ist der erste Wunsch frei.
-- **Die Kullerkette:** ein kleines Spiel im Baumhaus. Eine gerechnete Brücke öffnet drei Runden.
+| Kapitel | Welt | Was dort leuchtet |
+|---|---|---|
+| Vier Lichter | Leuchtturmküste | ein weißes Blinken am Meer |
+| | Eisfall | ein blauer Schimmer im Eis |
+| | Glutkessel | ein rotes Glühen im Berg |
+| | Honigwabe | ein goldener Schein in einer alten Eiche |
+| Zu Hause | Riesen-Baumhaus | Kullers eigene Lampionkette |
+| Die dunkle Kirmes | Kirmes bei Nacht | erst nichts, dann alles |
+| Träume | Dinotal | ein Vulkan am Horizont |
+
+Elli die Elster kommt mit, weil alles, was leuchtet, auch glitzert. Kuller will hin, Elli will haben.
+
+## Was es zu gewinnen gibt
+
+Niemand wünscht sich etwas. Belohnt wird, was gelernt ist.
+
+- **Ein Andenken je Welt:** Wer eine Welt zum ersten Mal schafft, bringt etwas mit.
+- **Ein Möbel je Reihe:** Sind alle Aufgaben einer Reihe richtig und ohne Hilfe abgerufen, kommt etwas Neues ins Baumhaus, von der Lichterkette für die Einerreihe bis zum Teleskop für die Siebenerreihe.
+- **Eine Laterne je Reihe:** Sitzt die Reihe auch nach Tagen noch, brennt ihre Laterne am Ast. Zehn Laternen sind das ganze kleine Einmaleins und das Ende der Geschichte.
+
+## Was sonst drin ist
+
 - **Rechnen, das sich anpasst:** Kuller merkt sich, welche Aufgaben sitzen, und holt hervor, was wackelt.
-- **Pausen:** Nach spätestens 30 Minuten wird Kuller müde und schläft eine halbe Stunde.
+- **Die Kullerkette:** ein kleines Spiel im Baumhaus. Eine gerechnete Brücke öffnet drei Runden.
+- **Pausen:** Nach spätestens 30 Minuten wird Kuller müde, sagt gute Nacht und schläft eine halbe Stunde.
 
 ## Für Eltern
 
-Das Zahnrad oben rechts führt hinter zwei Rechenfragen in den Elternbereich: Lernbericht, Einstellungen, Spielstand.
+Das Zahnrad oben rechts führt in den Elternbereich, hinter zwei Fragen, die nur Erwachsene beantworten können: Lernbericht, Einstellungen, Spielstand. Dort steht auch, was Möbel und Laternen bedeuten, und drei Fragen fürs Abendessen.
 
 - **Gespeichert wird nur auf diesem Gerät,** im Speicher des Browsers. Kuller sendet nichts und fragt nirgends an; es gibt kein Konto.
 - Wer die Browserdaten löscht, löscht den Spielstand. Im Elternbereich lässt er sich als Datei sichern und wieder einspielen, auch auf einem anderen Gerät.
