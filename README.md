@@ -4,7 +4,7 @@ Das kleine Einmaleins als Jump’n’Run. Kuller wohnt allein im Baum. Nachts is
 
 **Spielen:** https://kenaj85.github.io/kuller-demo/
 
-Am Telefon quer halten. Am schönsten läuft Kuller vom Home-Bildschirm: in Safari auf „Teilen“ tippen, dann auf „Zum Home-Bildschirm“; in Chrome über das Menü „Zum Startbildschirm hinzufügen“. Dann startet das Spiel wie eine App und füllt das ganze Bild.
+Am Telefon quer halten und den Ton anmachen (am iPhone: Lautstärke hoch, Stummschaltung aus); das Spiel sagt es beim ersten Start selbst. Am schönsten läuft Kuller vom Home-Bildschirm: in Safari auf „Teilen“ tippen, dann auf „Zum Home-Bildschirm“; in Chrome über das Menü „Zum Startbildschirm hinzufügen“. Dann startet das Spiel wie eine App und füllt das ganze Bild.
 
 ## Die Geschichte
 
