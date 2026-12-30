@@ -8,12 +8,13 @@ Am Telefon quer halten. Am schönsten läuft Kuller vom Home-Bildschirm: in Safa
 
 ## Die Geschichte
 
-| Kapitel | Welt | Was dort leuchtet |
+Achtzehn Welten, und der Einstieg ist sanft: Jede Welt bringt genau eine neue Bewegung dazu, die erste nur Springen. Zehn Welten leuchten, die anderen sind der Weg dorthin.
+
+| Kapitel | Welten | Was dort leuchtet |
 |---|---|---|
-| Vier Lichter | Leuchtturmküste | ein weißes Blinken am Meer |
-| | Eisfall | ein blauer Schimmer im Eis |
-| | Glutkessel | ein rotes Glühen im Berg |
-| | Honigwabe | ein goldener Schein in einer alten Eiche |
+| Der Wald | Moosbrücken, Bachtal, **Pilzhain**, Kirschhang, Nebelmoor, Herbstklamm | ein grünes Leuchten zwischen den Bäumen |
+| Der Berg | **Eisfall**, Wolkenstufen, **Kristallgrotte**, Gondelgrat, **Glutkessel**, **Sternwarte** | ein blauer Schimmer im Eis, ein Funkeln unter dem Berg, ein rotes Glühen, das Nordlicht |
+| Meer und Eiche | **Leuchtturmküste**, **Lampionfest**, **Honigwabe** | ein weißes Blinken, hundert bunte Lichter, ein goldener Schein |
 | Zu Hause | Riesen-Baumhaus | Kullers eigene Lampionkette |
 | Die dunkle Kirmes | Kirmes bei Nacht | erst nichts, dann alles |
 | Träume | Dinotal | ein Vulkan am Horizont |
